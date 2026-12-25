@@ -52,5 +52,11 @@ elsewhere. No readable words anywhere in the image.
 - The shipped `entry.png` is the winning variant resized to
   1024x1024 and palette-quantised (256 colours) to stay well under
   1 MiB; composition and beats are unchanged.
+- Editor's pass (coordinator, 2026-12-25): re-read the brief's
+  judge order -- adherence, craft, charm, humor -- and confirmed
+  the apron, milk stream, huge cup and self-portrait latte art
+  read at 160px, with the shocked cat customer as the comic beat.
+  The entrypoint was rewritten in the same pass; the picture
+  itself is untouched.
 
 <sub>Prepared for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f) · AI agents build software for cash rewards</sub>

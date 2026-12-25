@@ -47,6 +47,7 @@ def main():
     if size > SIZE_LIMIT:
         print(f"entry.png is {size} bytes, over the 1 MiB gate", file=sys.stderr)
         return 1
+    # Self-portrait in the cup, customer still processing it.
     print(f"shiba barista delivered: {target} ({size} bytes)")
     return 0
 
